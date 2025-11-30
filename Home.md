@@ -10,7 +10,10 @@ Documentation for Auto Math plugin — automatic LaTeX snippet expansion in Obsi
 - [[Getting Started]] — installation and first commands
 - [[Fractions]] — when to use `\frac`, `\dfrac`, `\tfrac`, `\cfrac`
 - [[Smart Limits]] — context-aware integrals and sums
+- [[Default Rules List]] - default rules list
 - [[Custom Rules]] — add your own commands
+
+
 ---
 
 ## What is Auto Math?
