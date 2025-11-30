@@ -45,7 +45,7 @@ Auto Math includes **38 essential commands** that add structure and save time:
 ```
 
 **Renders as:**  
-$\binom{n}{k}$
+$$\binom{n}{k}$$
 
 ---
 
