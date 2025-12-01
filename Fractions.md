@@ -1,11 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Fractions</h1>
-<blockquote>
-<p><strong>Difficulty:</strong> 🟢 Beginner<br>
-<strong>Category:</strong> Operators</p>
-</blockquote>
-<hr>
 <h2>📖 Overview</h2>
 <p>LaTeX provides several fraction commands, each suited for different contexts. <strong>The key is choosing the right one based on where and how you use it.</strong></p>
 <hr>
@@ -135,38 +130,11 @@ $$
 \end{pmatrix}$$</p>
 <p>Use <code>\dfrac</code> for uniform element sizes.</p>
 <hr>
-<h2>💡 Quick Tips</h2>
-<p><strong>Tip 1: Start with <code>\frac</code></strong><br>
-Use it as default. Only switch to others when you have a specific reason.</p>
-<p><strong>Tip 2: Avoid deep nesting</strong></p>
-<pre><code class="language-latex">❌ \frac{1}{\frac{1}{\frac{1}{x}}}  (unreadable)
-✅ Use \cfrac for chains
-✅ Or simplify: just write x
-</code></pre>
-<p><strong>Tip 3: Display math for complex fractions</strong><br>
-If a fraction has multiple terms or nested elements, use <code>$$...$$</code> for readability.</p>
-<hr>
-<h2>⚠️ Common Mistakes</h2>
-<p><strong>Mistake 1: Forgetting braces</strong></p>
-<pre><code class="language-latex">❌ \frac12      (breaks)
-✅ \frac{1}{2}  (works)
-</code></pre>
-<p><strong>Mistake 2: Using <code>\cfrac</code> for simple fractions</strong></p>
-<pre><code class="language-latex">❌ $\cfrac{a}{b}$  (wrong context)
-✅ $\frac{a}{b}$   (correct)
-</code></pre>
-<p><strong>Mistake 3: Not adapting to context</strong></p>
-<pre><code class="language-latex">❌ $\dfrac{a}{b}$ everywhere  (disrupts text)
-✅ $\frac{a}{b}$ in paragraphs (adapts)
-</code></pre>
-<hr>
 <h2>🔗 See Also</h2>
 <ul>
 <li>[[Getting Started]] — first commands to try</li>
 <li>[[Smart Limits]] — another context-aware feature</li>
 <li>[[Custom Rules]] — add your own fraction shortcuts</li>
 </ul>
-<hr>
-<p><em>Last updated: 30 November 2025</em></p></body></html><!--EndFragment-->
 </body>
 </html>
