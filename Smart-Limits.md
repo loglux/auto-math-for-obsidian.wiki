@@ -1,12 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Smart Limits</h1>
-<blockquote>
-<p><strong>Difficulty:</strong> 🟢 Beginner<br>
-<strong>Category:</strong> Feature<br>
-<strong>Auto Math Version:</strong> 0.2.0+</p>
-</blockquote>
-<hr>
 <h2>📖 Overview</h2>
 <p>Smart Limits is Auto Math's context-aware expansion feature for integrals and summations. It automatically chooses the right formatting based on whether you're in inline math (<code>$...$</code>) or display math (<code>$$...$$</code>).</p>
 <p><strong>Key principle:</strong> The same trigger (<code>\int</code> or <code>\sum</code>) expands differently depending on context, giving you the mathematically appropriate format automatically.</p>
@@ -181,7 +174,7 @@ Always type <code>\limits</code> yourself when needed.</p>
 </li>
 <li>
 <p><strong>Working with specific styles</strong><br>
-Some documents have style requirements that differ from standard.</p>
+Some documents have style requirements that differ from the standard.</p>
 </li>
 <li>
 <p><strong>Compatibility concerns</strong><br>
@@ -195,8 +188,5 @@ If you're copying LaTeX to another system that doesn't support <code>\limits</co
 <li><a href="https://en.wikibooks.org/wiki/LaTeX/Mathematics#Sums_and_integrals">Limits notation in LaTeX</a></li>
 <li><a href="https://en.wikibooks.org/wiki/LaTeX/Mathematics#Mathematics_environments">Display vs inline math</a></li>
 </ul>
-<hr>
-<p><strong>Last updated:</strong> 30 November 2025<br>
-<strong>Feature introduced:</strong> Auto Math v0.2.0</p>
 </body>
 </html>
