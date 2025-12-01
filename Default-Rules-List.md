@@ -1,9 +1,4 @@
 # Command Reference
-
-Complete list of all default commands in Auto Math v0.2.1.
-
----
-
 ## 📋 Quick Overview
 
 Auto Math includes **38 essential commands** that add structure and save time:
