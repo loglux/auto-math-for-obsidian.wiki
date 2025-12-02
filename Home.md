@@ -6,7 +6,7 @@ Documentation for Auto Math plugin — automatic LaTeX snippet expansion in Obsi
 
 Auto Math is designed to simplify LaTeX input without replacing standard LaTeX syntax with custom keywords or shortcuts you need to learn separately. 
 
-The plugin expands familiar LaTeX commands like \frac, \sqrt, and \sum into ready-to-edit templates, preserving the standard LaTeX workflow you already know. There are only two deliberate shortcuts: ^^ for superscripts (^{}) and __ for subscripts (_{}), added for convenience when typing quickly. 
+The plugin expands familiar LaTeX commands like `\frac`, `\sqrt`, and `\sum` into ready-to-edit templates, preserving the standard LaTeX workflow you already know. There are only two deliberate shortcuts: `^^` for superscripts (`^{}`) and __ for subscripts (`_{}`), added for convenience when typing quickly. 
 
 I don't aim to include every possible LaTeX command — instead, rules are added thoughtfully as needed. As a mathematics student, I'm developing this plugin alongside my studies, and it significantly helps with writing assessments. If you have suggestions or questions, please open an issue on GitHub.
 
