@@ -86,7 +86,7 @@ $$\binom{n}{k}$$
 |`\liminf`|`\liminf_{}`|Limit inferior|
 |`\max`|`\max_{}`|Maximum|
 |`\min`|`\min_{}`|Minimum|
-|`\inf`|`\inf_{}`|Infimum|
+|`\inf_`|`\inf_{}`|Infimum|
 |`\sup`|`\sup_{}`|Supremum|
 
 **Smart Limits:** `\sum` and `\int` automatically adapt to inline/display context.
