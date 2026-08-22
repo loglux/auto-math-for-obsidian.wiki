@@ -83,13 +83,13 @@ With Auto Math:
 
 ## Default Commands
 
-Auto Math includes 30+ commands:
+Auto Math includes 48 commands:
 
 **Operators:** `\frac`, `\sqrt`, `\sum`, `\int`, `\lim`  
-**Formatting:** `\text`, `\vec`, `\hat`, `\bar`  
-**Environments:** `\align`, `\matrix`, `\cases`
+**Formatting:** `\text`, `\vec`, `\hat`, `\bar`, `\paren`, `\brack`, `\brace`, `\substack`  
+**Environments:** `\align`, `\matrix`, `\cases`, `\multline`, `\alignat`
 
-Full list in [[Getting Started]].
+Full list in [[Default Rules List]].
 
 ---
 

@@ -1,14 +1,15 @@
 # Command Reference
 ## 📋 Quick Overview
 
-Auto Math includes **38 essential commands** that add structure and save time:
+Auto Math includes **48 essential commands** that add structure and save time:
 
 - **Fractions** — 4 variants
 - **Binomial coefficients** — 3 variants
-- **Text & formatting** — 7 commands
+- **Text & formatting** — 14 commands
 - **Sums, integrals & limits** — 9 commands
+- **Logarithms** — 1 command
 - **Subscripts & superscripts** — 3 shortcuts
-- **LaTeX environments** — 9 multiline templates
+- **LaTeX environments** — 14 multiline templates
 
 ---
 
@@ -52,12 +53,16 @@ $$\binom{n}{k}$$
 |`\sqrt`|`\sqrt{}`|Square root|
 |`\root`|`\sqrt[]{}`|nth root|
 |`\abs`|`\left\|{}\right\|`|Absolute value|
-|`\norm`|`\left\|{}\right\|
+|`\norm`|`\left\\|{}\right\\|`|Norm|
+|`\paren`|`\left({}\right)`|Auto-sized round brackets|
+|`\brack`|`\left[{}\right]`|Auto-sized square brackets|
+|`\brace`|`\left\{{}\right\}`|Auto-sized curly brackets|
 |`\vec`|`\vec{}`|Vector arrow|
 |`\hat`|`\hat{}`|Hat accent|
 |`\bar`|`\bar{}`|Bar accent|
 |`\overline`|`\overline{}`|Overline|
 |`\underline`|`\underline{}`|Underline|
+|`\substack`|`\substack{}`|Multi-line subscript (e.g. under `\sum`)|
 
 **Examples:**
 
@@ -157,7 +162,12 @@ Multiline templates for complex structures:
 |`\matrix`|`\begin{matrix}...\end{matrix}`|Matrix without brackets|
 |`\pmatrix`|`\begin{pmatrix}...\end{pmatrix}`|Matrix with ( )|
 |`\bmatrix`|`\begin{bmatrix}...\end{bmatrix}`|Matrix with [ ]|
+|`\vmatrix`|`\begin{vmatrix}...\end{vmatrix}`|Matrix with \| \| (determinant)|
+|`\Vmatrix`|`\begin{Vmatrix}...\end{Vmatrix}`|Matrix with ‖ ‖ (double bars)|
+|`\smallmatrix`|`\begin{smallmatrix}...\end{smallmatrix}`|Compact matrix for inline math|
 |`\split`|`\begin{split}...\end{split}`|Split long equations|
+|`\multline`|`\begin{multline}...\end{multline}`|Long equation, first/last line aligned to margins|
+|`\alignat`|`\begin{alignat}{}...\end{alignat}`|Aligned equations with explicit column count|
 
 **Example:**
 
