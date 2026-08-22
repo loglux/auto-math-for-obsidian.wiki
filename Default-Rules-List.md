@@ -78,6 +78,32 @@ $$\binom{n}{k}$$
 
 **Renders as:** $\left|x\right|$
 
+```latex
+\paren [space] → \left(\frac{a}{b}\right)
+```
+
+**Renders as:** $\left(\frac{a}{b}\right)$
+
+**Why `\paren` instead of typing `(` `)` by hand?** Plain parentheses stay a fixed size, so they look too small around a fraction or anything tall. `\left(...\right)` auto-scales to the height of what's inside — compare `(\frac{a}{b})` with `\left(\frac{a}{b}\right)`. `\brack` and `\brace` do the same for `[ ]` and `{ }`.
+
+```latex
+\brack [space] → \left[\frac{a}{b}\right]
+```
+
+**Renders as:** $\left[\frac{a}{b}\right]$
+
+```latex
+\brace [space] → \left\{\frac{a}{b}\right\}
+```
+
+**Renders as:** $\left\{\frac{a}{b}\right\}$
+
+```latex
+\substack [space] → \sum_{\substack{0 \le i \le m \\ 0 < j < n}}
+```
+
+**Renders as:** $\sum_{\substack{0 \le i \le m \\ 0 < j < n}}$
+
 ---
 
 ## Sums, Integrals & Limits
@@ -201,3 +227,65 @@ $$
 **Renders as:**
 
 $$\begin{align} x + y &= 5 \ x &= 5 - y \end{align}$$
+
+---
+
+### More Environment Examples
+
+**`\vmatrix` — determinant:**
+
+```latex
+$$
+\vmatrix [space]
+$$
+```
+
+Fill it in:
+
+```latex
+$$
+\begin{vmatrix}
+a & b \\
+c & d
+\end{vmatrix}
+$$
+```
+
+**Renders as:**
+
+$$\begin{vmatrix} a & b \\ c & d \end{vmatrix}$$
+
+**`\smallmatrix` — compact matrix for inline math:**
+
+```latex
+$\begin{smallmatrix} 1 & 0 \\ 0 & 1 \end{smallmatrix}$
+```
+
+Stays small enough to sit inside a line of text, unlike `\matrix`/`\pmatrix` which are meant for `$$...$$`.
+
+**`\multline` — long equation split across lines (first line left, last line right):**
+
+```latex
+$$
+\multline [space]
+$$
+```
+
+Fill it in:
+
+```latex
+$$
+\begin{multline}
+a + b + c + d \\
+= e + f + g
+\end{multline}
+$$
+```
+
+**`\alignat` — like `\align` but with an explicit column count:**
+
+```latex
+\alignat [space] → \begin{alignat}{2}
+```
+
+Cursor lands inside `{}` so you can type the number of columns straight away, then add rows with `&` same as `\align`.
